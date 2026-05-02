@@ -1,16 +1,13 @@
-## Hi there 👋
+Howdy 👋
+I'm Ben Howard — a UX Strategist & Senior Product Designer with 10+ years of experience and a d.MBA.
+I architect strategic blueprints for complex organizations: U.S. Air Force, Pfizer, Capital Group. I work where business strategy and design craft meet — particularly on AI-native products in regulated, mission-critical environments.
+What's on this GitHub
+This is my experimental space for AI-native design workflows. Most of my production design work lives behind enterprise NDAs; what's here is where I sketch, prototype, and stress-test new tools.
 
-<!--
-**HowdyByDesign/HowdyByDesign** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+aiuxui — Experimental space for integrating AI into my UX and UI process
 
-Here are some ideas to get you started:
+Elsewhere
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Portfolio: howdybydesign.com
+💼 LinkedIn: linkedin.com/in/bhowarddesign
+✉️ Email: Howdy@howdybydesign.com
